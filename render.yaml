@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: news-letter
+    env: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NAVER_CLIENT_ID
+        value: WLvsOawpAT3V87AdQrmx
+      - key: NAVER_CLIENT_SECRET
+        value: 8qYFix6w5h
+      - key: PORT
+        value: 3001
